@@ -78,3 +78,10 @@ git pull
 ```
 
 **Done**
+
+## If i don't to add changes i made in local and want to pull dierectly from the git repo
+```bash
+git reset --hard
+git pull origin master
+```
+this will delete all the local changes made in the pc and will add the fresh and updated repo from the git
